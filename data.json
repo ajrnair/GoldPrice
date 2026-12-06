@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T18:43:34Z",
+  "generated_at": "2026-12-06T00:37:39Z",
   "default_city": "Mumbai",
   "fx": {
     "usd_inr": 93.04,
     "source": "Fawaz Ahmed currency-api",
     "source_type": "Live fallback",
     "source_url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
-    "as_of": "2026-12-05T18:43:35Z",
+    "as_of": "2026-12-06T00:37:41Z",
     "status": "fresh",
     "cadence": "Live public no-key FX fallback",
     "notes": "Used because the official FBIL reference rate was not parseable from public page text."
@@ -24,7 +24,7 @@
       "currency": "USD",
       "unit": "troy_ounce",
       "price": 3795.15,
-      "as_of": "2026-12-05T18:43:17Z",
+      "as_of": "2026-12-06T00:37:17Z",
       "status": "fresh",
       "cadence": "Live no-key public XAU/USD spot feed",
       "notes": "Live global spot context. Not an official fixing or a retail buyer price.",
@@ -144,7 +144,7 @@
       "currency": "INR",
       "unit": "gram",
       "price": 12989.16,
-      "as_of": "2026-12-05T18:43:40Z",
+      "as_of": "2026-12-06T00:37:46Z",
       "status": "fresh",
       "cadence": "Live retail quote when available",
       "notes": "Digital gold source. Parsed only if a live quote is present in public page text.",
