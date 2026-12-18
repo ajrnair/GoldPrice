@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T21:04:10Z",
+  "generated_at": "2026-12-18T00:40:11Z",
   "default_city": "Mumbai",
   "fx": {
     "usd_inr": 92.26,
     "source": "Fawaz Ahmed currency-api",
     "source_type": "Live fallback",
     "source_url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
-    "as_of": "2026-12-17T21:04:11Z",
+    "as_of": "2026-12-18T00:40:12Z",
     "status": "fresh",
     "cadence": "Live public no-key FX fallback",
     "notes": "Used because the official FBIL reference rate was not parseable from public page text."
@@ -23,15 +23,15 @@
       "fineness": 999,
       "currency": "USD",
       "unit": "troy_ounce",
-      "price": 3704.99,
-      "as_of": "2026-12-17T21:04:08Z",
+      "price": 3689.78,
+      "as_of": "2026-12-18T00:40:08Z",
       "status": "fresh",
       "cadence": "Live no-key public XAU/USD spot feed",
       "notes": "Live global spot context. Not an official fixing or a retail buyer price.",
-      "price_inr_per_gram": 10989.84,
-      "price_usd_per_gram": 119.12,
-      "price_inr_per_10g": 109898.45,
-      "price_usd_per_oz": 3704.99
+      "price_inr_per_gram": 10944.73,
+      "price_usd_per_gram": 118.63,
+      "price_inr_per_10g": 109447.28,
+      "price_usd_per_oz": 3689.78
     },
     {
       "id": "ibja-999",
@@ -44,7 +44,7 @@
       "currency": "INR",
       "unit": "gram",
       "price": 12555.0,
-      "as_of": "16/12/2026",
+      "as_of": "17/12/2026",
       "status": "fresh",
       "cadence": "Twice daily on business days, around 12:05 PM and 5:05 PM IST",
       "notes": "IBJA 999 purity rate. Used as the India benchmark.",
@@ -64,7 +64,7 @@
       "currency": "INR",
       "unit": "gram",
       "price": 11500.0,
-      "as_of": "16/12/2026",
+      "as_of": "17/12/2026",
       "status": "fresh",
       "cadence": "Twice daily on business days, around 12:05 PM and 5:05 PM IST",
       "notes": "IBJA 916 purity rate. Shown as jewellery context, not the primary benchmark.",
@@ -144,7 +144,7 @@
       "currency": "INR",
       "unit": "gram",
       "price": 12949.46,
-      "as_of": "2026-12-17T21:04:16Z",
+      "as_of": "2026-12-18T00:40:18Z",
       "status": "fresh",
       "cadence": "Live retail quote when available",
       "notes": "Digital gold source. Parsed only if a live quote is present in public page text.",
@@ -343,15 +343,15 @@
       "fineness": 999,
       "currency": "INR",
       "unit": "gram",
-      "price": 12779.0,
+      "price": 12778.0,
       "as_of": "18 December 2026",
       "status": "fresh",
       "cadence": "Localized consumer gold-rate page",
       "notes": "Chandigarh city reference from Goodreturns. Useful for local comparison, not an official benchmark.",
-      "price_inr_per_gram": 12779.0,
-      "price_usd_per_gram": 138.51,
-      "price_inr_per_10g": 127790.0,
-      "price_usd_per_oz": 4308.17
+      "price_inr_per_gram": 12778.0,
+      "price_usd_per_gram": 138.5,
+      "price_inr_per_10g": 127780.0,
+      "price_usd_per_oz": 4307.83
     },
     {
       "id": "goodreturns-chandigarh-916",
@@ -363,15 +363,15 @@
       "fineness": 916,
       "currency": "INR",
       "unit": "gram",
-      "price": 11715.0,
+      "price": 11714.0,
       "as_of": "18 December 2026",
       "status": "fresh",
       "cadence": "Localized consumer gold-rate page",
       "notes": "Chandigarh city reference from Goodreturns. Useful for jewellery context, not an official benchmark.",
-      "price_inr_per_gram": 11715.0,
-      "price_usd_per_gram": 126.98,
-      "price_inr_per_10g": 117150.0,
-      "price_usd_per_oz": 3949.46
+      "price_inr_per_gram": 11714.0,
+      "price_usd_per_gram": 126.97,
+      "price_inr_per_10g": 117140.0,
+      "price_usd_per_oz": 3949.12
     },
     {
       "id": "goodreturns-chandigarh-750",
@@ -383,15 +383,15 @@
       "fineness": 750,
       "currency": "INR",
       "unit": "gram",
-      "price": 9588.0,
+      "price": 9587.0,
       "as_of": "18 December 2026",
       "status": "fresh",
       "cadence": "Localized consumer gold-rate page",
       "notes": "Chandigarh city reference from Goodreturns. Useful for lower-purity jewellery context.",
-      "price_inr_per_gram": 9588.0,
-      "price_usd_per_gram": 103.92,
-      "price_inr_per_10g": 95880.0,
-      "price_usd_per_oz": 3232.39
+      "price_inr_per_gram": 9587.0,
+      "price_usd_per_gram": 103.91,
+      "price_inr_per_10g": 95870.0,
+      "price_usd_per_oz": 3232.05
     },
     {
       "id": "groww-999",
@@ -403,15 +403,15 @@
       "fineness": 999,
       "currency": "INR",
       "unit": "10g",
-      "price": 127640.0,
-      "as_of": "17 Dec 2026",
+      "price": 127630.0,
+      "as_of": "18 Dec 2026",
       "status": "fresh",
       "cadence": "Consumer gold-rate reference page",
       "notes": "India consumer reference rate. Shown as buyer context, not an official bullion benchmark.",
-      "price_inr_per_gram": 12764.0,
-      "price_usd_per_gram": 138.35,
-      "price_inr_per_10g": 127640.0,
-      "price_usd_per_oz": 4303.11
+      "price_inr_per_gram": 12763.0,
+      "price_usd_per_gram": 138.34,
+      "price_inr_per_10g": 127630.0,
+      "price_usd_per_oz": 4302.77
     },
     {
       "id": "groww-916",
@@ -423,15 +423,15 @@
       "fineness": 916,
       "currency": "INR",
       "unit": "10g",
-      "price": 117000.0,
-      "as_of": "17 Dec 2026",
+      "price": 116990.0,
+      "as_of": "18 Dec 2026",
       "status": "fresh",
       "cadence": "Consumer gold-rate reference page",
       "notes": "India consumer reference rate. Shown as jewellery context, not an official bullion benchmark.",
-      "price_inr_per_gram": 11700.0,
-      "price_usd_per_gram": 126.82,
-      "price_inr_per_10g": 117000.0,
-      "price_usd_per_oz": 3944.4
+      "price_inr_per_gram": 11699.0,
+      "price_usd_per_gram": 126.8,
+      "price_inr_per_10g": 116990.0,
+      "price_usd_per_oz": 3944.07
     },
     {
       "id": "mcx-gold-futures",
@@ -500,8 +500,8 @@
       "compared_rate_id": "global-spot-xau",
       "basis": "IBJA 24K",
       "compared_source_name": "Gold API XAU/USD",
-      "inr_per_gram_diff": -1565.16,
-      "pct_diff": -12.47,
+      "inr_per_gram_diff": -1610.27,
+      "pct_diff": -12.83,
       "status": "fresh"
     },
     {
@@ -536,7 +536,7 @@
       "compared_rate_id": "goodreturns-chandigarh-999",
       "basis": "IBJA 24K",
       "compared_source_name": "Goodreturns Chandigarh 24K",
-      "inr_per_gram_diff": 224.0,
+      "inr_per_gram_diff": 223.0,
       "pct_diff": 1.78,
       "status": "fresh"
     },
@@ -545,7 +545,7 @@
       "compared_rate_id": "groww-999",
       "basis": "IBJA 24K",
       "compared_source_name": "Groww India Gold Rate 24K",
-      "inr_per_gram_diff": 209.0,
+      "inr_per_gram_diff": 208.0,
       "pct_diff": 1.66,
       "status": "fresh"
     },
@@ -554,8 +554,8 @@
       "compared_rate_id": "global-spot-xau",
       "basis": "Dubai City of Gold 24K",
       "compared_source_name": "Gold API XAU/USD",
-      "inr_per_gram_diff": 608.23,
-      "pct_diff": 5.86,
+      "inr_per_gram_diff": 563.12,
+      "pct_diff": 5.42,
       "status": "fresh"
     },
     {
@@ -590,8 +590,8 @@
       "compared_rate_id": "goodreturns-chandigarh-999",
       "basis": "Dubai City of Gold 24K",
       "compared_source_name": "Goodreturns Chandigarh 24K",
-      "inr_per_gram_diff": 2397.39,
-      "pct_diff": 23.09,
+      "inr_per_gram_diff": 2396.39,
+      "pct_diff": 23.08,
       "status": "fresh"
     },
     {
@@ -599,8 +599,8 @@
       "compared_rate_id": "groww-999",
       "basis": "Dubai City of Gold 24K",
       "compared_source_name": "Groww India Gold Rate 24K",
-      "inr_per_gram_diff": 2382.39,
-      "pct_diff": 22.95,
+      "inr_per_gram_diff": 2381.39,
+      "pct_diff": 22.94,
       "status": "fresh"
     }
   ],
